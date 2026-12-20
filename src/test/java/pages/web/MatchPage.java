@@ -12,7 +12,6 @@ public class MatchPage {
     private final WebDriver driver;
     private final WebDriverWait wait;
 
-    // Заголовок страницы матча (h1 или заголовок с названиями команд)
     private final By h1 = By.cssSelector("h1");
 
     public MatchPage(WebDriver driver) {

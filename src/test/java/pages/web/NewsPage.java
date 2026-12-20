@@ -12,7 +12,6 @@ public class NewsPage {
     private final WebDriver driver;
     private final WebDriverWait wait;
 
-    // Заголовок страницы новости/статьи
     private final By h1 = By.cssSelector("h1");
 
     public NewsPage(WebDriver driver) {

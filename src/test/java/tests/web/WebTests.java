@@ -59,15 +59,6 @@ public class WebTests extends BaseWebTest {
 
         home.closePopupsIfPresent();
 
-        // --- ОТЛАДКА ---
-        System.out.println("[DEBUG] URL: " + driver.getCurrentUrl());
-        System.out.println("[DEBUG] top-news count: " + driver.findElements(By.cssSelector("div.top-news")).size());
-        System.out.println("[DEBUG] news-item count: " + driver.findElements(By.cssSelector("li.news-item")).size());
-        System.out.println("[DEBUG] news-item__title count: " + driver.findElements(By.cssSelector("a.news-item__title")).size());
-        System.out.println("[DEBUG] top-news innerHTML (first 500 chars): "
-                + driver.findElement(By.cssSelector("div.top-news")).getAttribute("innerHTML").substring(0, Math.min(500,
-                driver.findElement(By.cssSelector("div.top-news")).getAttribute("innerHTML").length())));
-
         String firstNewsTitle = home.getFirstNewsTitle();
         Assert.assertFalse(firstNewsTitle.isEmpty(), "Заголовок первой новости не должен быть пустым");
 

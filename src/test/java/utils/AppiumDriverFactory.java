@@ -28,7 +28,7 @@ public class AppiumDriverFactory {
         }
 
         AndroidDriver driver = new AndroidDriver(serverUrl, options);
-        driver.manage().timeouts().implicitlyWait(Duration.ZERO); // только явные ожидания
+        driver.manage().timeouts().implicitlyWait(Duration.ZERO);
         return driver;
     }
 }

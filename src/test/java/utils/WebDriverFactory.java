@@ -23,12 +23,10 @@ public class WebDriverFactory {
                 chromeOptions.addArguments("--disable-notifications");
                 chromeOptions.addArguments("--disable-popup-blocking");
 
-//                chromeOptions.addArguments("--disable-notifications");
-//                chromeOptions.addArguments("--disable-popup-blocking");
                 chromeOptions.addArguments("--disable-extensions");
                 chromeOptions.addArguments("--disable-blink-features=AutomationControlled");
                 chromeOptions.addArguments("--user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36");
-                // на случай запуска в CI/без GUI
+
                 if (ConfigReader.getBoolean("web.headless")) {
                     chromeOptions.addArguments("--headless=new");
                     chromeOptions.addArguments("--window-size=1920,1080");
@@ -50,7 +48,7 @@ public class WebDriverFactory {
 
         driver.manage().timeouts().pageLoadTimeout(
                 Duration.ofSeconds(ConfigReader.getInt("web.page.load.timeout")));
-        driver.manage().timeouts().implicitlyWait(Duration.ZERO); // только явные ожидания
+        driver.manage().timeouts().implicitlyWait(Duration.ZERO);
         return driver;
     }
 }

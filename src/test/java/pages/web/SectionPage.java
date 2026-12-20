@@ -12,7 +12,6 @@ public class SectionPage {
     private final WebDriver driver;
     private final WebDriverWait wait;
 
-    // h1 в хлебных крошках раздела
     private final By breadcrumbsH1 = By.cssSelector("div.breadcrumbs h1");
 
     public SectionPage(WebDriver driver) {
