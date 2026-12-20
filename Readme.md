@@ -1,6 +1,10 @@
 Перенос проекта
 
-1) git clone 
+1) git clone https://github.com/Timon27M/Tests-project
+
+2) cd Tests-project
+
+3) mvn clean compile test-compile
 
 # Автотесты для веб-сайта Championat.com и Android-приложения Wikipedia
 
